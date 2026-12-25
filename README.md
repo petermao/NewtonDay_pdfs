@@ -26,6 +26,7 @@ download individual files or the whole set.
 * 2023: Bernoulli
 * 2024: -
 * 2025: Classical physics in the 1957 neutrino helicity experiment
+* 2026: Taylor series
 
 # Bounties
 
